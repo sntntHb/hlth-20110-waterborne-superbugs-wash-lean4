@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Pure Lean 4 Formal Resolution of HLTH-20110: Waterborne Superbugs & SARS-CoV-2, Multi-Barrier Disinfection, and Wastewater Surveillance Lead Time"
+message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
+type: software
+authors:
+  - alias: sntntHb
+    name: sntntHb
+repository-code: "https://github.com/sntntHb/hlth-20110-waterborne-superbugs-wash-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-21"
+keywords:
+  - lean4
+  - formal-verification
+  - wash
+  - wastewater-surveillance
+  - antimicrobial-resistance
+  - hlth-20110

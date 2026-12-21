@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20110: Waterborne Superbugs & SARS-CoV-2, Multi-Barrier Disinfection, and Wastewater Surveillance Lead Time",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20110: Emerging Superbugs and SARS-CoV-2 on Plastics and in Water (Joo & Choi, JECE 2020)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "wash",
+    "wastewater-surveillance",
+    "antimicrobial-resistance",
+    "hlth-20110"
+  ]
+}
