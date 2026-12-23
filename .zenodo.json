@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20110: Waterborne Superbugs & SARS-CoV-2, Multi-Barrier Disinfection, and Wastewater Surveillance Lead Time",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20110: Emerging Superbugs and SARS-CoV-2 on Plastics and in Water (Joo & Choi, JECE 2020)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20110: Waterborne Superbugs & SARS-CoV-2, Multi-Barrier Disinfection, and Wastewater Surveillance Lead Time",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20110</strong> (Sung Hee Joo and Heechul Choi, <em>Field grand challenge with emerging superbugs and the novel coronavirus (SARS-CoV-2) on plastics and in water</em>, <em>Journal of Environmental Chemical Engineering</em>, 2020/2021, DOI: 10.1016/j.jece.2020.104721), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Waterborne Superbugs &amp; SARS-CoV-2, Multi-Barrier Disinfection, and Wastewater Surveillance Lead Time</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>multi_barrier_water_disinfection_reduction</code> shows that for independent miss rates <code>s1, s2 ∈ (0, 1)</code>, joint miss rate <code>s1·s2</code> lies strictly below both <code>s1</code> and <code>s2</code>, with reductions <code>s1(1 − s2)</code> and <code>(1 − s1)s2</code>; (2) <code>wastewater_surveillance_lead_time_value</code> (wastewater surveillance lead time value) establishes <code>0 &lt; g · (t0 − t1) ∧ (0 &lt; g · (t0 − t1) − cW ↔ cW &lt; g · (t0 − t1))</code>; (3) <code>plastic_biofilm_amr_attenuation</code> shows that for cohort scale <code>h &gt; 0</code>, lowering the adverse rate from <code>M0</code> to <code>M1</code> (<code>M1 &lt; M0</code>) yields an exact reduction of <code>h(M0 − M1) &gt; 0</code>; (4) <code>watershed_wash_safety_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · r1 i) &lt; finSum (fun i =&gt; N i · r0 i)</code>). A concrete exact-rational witness <code>waterborne_superbugs_witness</code> over <code>RatQ</code> verifies <code>s1 = 1/100, s2 = 1/100</code> satisfying <code>s1·s2 = 1/10000 ∧ s1·s2 &lt; s1</code>.</p><p>All proofs are machine-checked in <code>WaterborneSuperbugsWASHResolution.lean</code> (1,168 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20110-waterborne-superbugs-wash-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "wastewater-surveillance",
     "antimicrobial-resistance",
     "hlth-20110"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.jece.2020.104721",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
